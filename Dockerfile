@@ -1,4 +1,4 @@
-FROM node:lts-alpine3.23
+FROM node:26.15.1-alpine3.24
 
 WORKDIR /workdir
 
